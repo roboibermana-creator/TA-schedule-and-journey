@@ -39,7 +39,7 @@ nav a.on::after{content:"";position:absolute;left:50%;bottom:5px;width:26px;heig
 .brk button em{width:56px;display:grid;place-items:center}.brk p{margin-top:9px;font-size:16px;font-weight:600;line-height:1.35;text-shadow:0 1px 6px #182038}
 @media(max-width:760px){.hero{height:720px}.hero h1{font-size:14.4vw;white-space:normal;top:21%;line-height:1.02}.logo{top:62px}.mul{top:62px}.bwh{flex-direction:column;align-items:stretch;bottom:24px;gap:16px}.st{gap:10px}.st a{flex:1;width:auto}.brk{width:100%}.brk button{height:80px}nav{width:100%;border-radius:0;justify-content:flex-start;padding:0 6px}nav a{padding:12px 12px 14px}}
 </style>
-<nav aria-label="Bagian"><a href="#beranda">Beranda</a><a href="#latihan">Latihan</a><a href="#rig">Simulasi</a><a href="#rumus">Rumus</a><a href="#ilmu">Pipa</a><a href="#metode">Metode</a><a href="#jurnal">Jurnal</a><a href="#jadwal">Jadwal</a><a href="#bimbingan">Bimbingan</a><a href="#berkas">Berkas</a><a href="#akun">Akun</a></nav>
+<nav aria-label="Bagian"><a href="#beranda">Beranda</a><a href="#latihan">Latihan</a><a href="#video">Video</a><a href="#rig">Simulasi</a><a href="#rumus">Rumus</a><a href="#ilmu">Pipa</a><a href="#metode">Metode</a><a href="#jurnal">Jurnal</a><a href="#jadwal">Jadwal</a><a href="#bimbingan">Bimbingan</a><a href="#berkas">Berkas</a><a href="#akun">Akun</a></nav>
 <section class="hero" id="beranda">
 <img src="langit.webp" alt=""><h1>MENUJU SEMPRO</h1><img class="dpn" src="gunung.webp" alt="Ilustrasi pegunungan dengan jalur pipa yang naik ke puncak">
 <div class="logo"><b>TA 2027</b>Deteksi kebocoran pipa</div>
@@ -122,6 +122,15 @@ nav a.on::after{content:"";position:absolute;left:50%;bottom:5px;width:26px;heig
 @media(max-width:860px){.rms,.dua,.cat3{grid-template-columns:minmax(0,1fr)}.rmd{position:static;display:flex;overflow-x:auto;gap:6px;padding-bottom:6px}.rmd h3{display:none}.rmd button{flex:none;background:var(--kartu);white-space:nowrap}.mjk,.mjk .hsl{grid-template-columns:1fr 1fr}.smr{height:82vh}.dfs div{grid-template-columns:1fr}.meja canvas{height:210px}.rkk{font-size:14px}}
 @media(max-width:1180px){.logo{top:66px}.mul{top:66px}}
 </style>
+<style>
+.vdo{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}.vdo video{display:block;width:100%;aspect-ratio:9/16;max-height:86vh;border-radius:20px;background:#cfe8ec;object-fit:contain}
+.bab{display:grid;margin-bottom:26px}.bab button{display:grid;grid-template-columns:58px 1fr;align-items:center;min-height:48px;padding:6px 10px 6px 0;border:0;border-bottom:1px solid var(--garis);background:none;text-align:left;font-weight:700;font-size:18px;line-height:1.3}.bab button>span{color:var(--kuning);font-variant-numeric:tabular-nums}.bab button:hover,.bab button[aria-current=true]{color:var(--pink)}
+@media(max-width:860px){.vdo{grid-template-columns:minmax(0,1fr)}.vdo video{max-width:400px;margin:auto}}
+</style>
+<section id="video"><div class="isi"><div class="kep"><div><p class="lb">Video</p><h2>Pahami alatnya dalam dua menit</h2><p class="sub">Tetes belum paham alatnya, Pak Dosen menjelaskan. Dialognya dibaca di balon, suaranya cuma efek kartun.</p></div></div>
+<div class="vdo"><video id="vd" controls playsinline preload="none" poster="cara-kerja-alat.jpg" src="cara-kerja-alat.mp4" aria-label="Video cara kerja alat deteksi kebocoran, 1 menit 42 detik"></video>
+<div><div class="bab" id="vdB"></div><h3>Coba jawab sebelum lihat jawabannya</h3><p class="sub">Alatmu ngapain saja, dari pompa menyala sampai pompa mati?</p><details class="it tmb" style="margin-top:14px"><summary>Lihat jawabannya</summary><p style="margin-top:6px">Pompa menyala, lalu alat menunggu 10 detik sampai aliran stabil. Selama 30 detik berikutnya alat menghafal kondisi normal dan menghitung ambangnya. Setelah itu debit masuk dan keluar terus dibandingkan. Kalau selisihnya melewati ambang lebih dari 5 detik dan tekanannya turun, statusnya BOCOR. Relay mematikan pompa, alarm menyala, dan status dikunci sampai direset.</p><p class="sub" style="margin-top:8px">Angka di video hanya contoh, bukan hasil ukur alatmu.</p></details></div></div></div></section>
+
 <section id="rig"><div class="isi"><div class="kep"><div><p class="lb">Simulasi rig</p><h2>Jalankan rignya sebelum jadi</h2><p class="sub">Nyalakan pompa, tunggu data awal selesai, lalu buka bocornya. Angkanya hasil model, bukan data ukur.</p></div><a class="tb kc" style="color:#fff;text-decoration:none" href="rig.html" target="_blank" rel="noopener">Buka layar penuh</a></div>
 <div class="smr" id="smr" title="Simulasi rig 3D"><a href="rig.html" target="_blank" rel="noopener">Buka simulasi rig 3D</a></div>
 <h3 style="margin-top:26px">Tiga hal yang masih beda dengan proposalmu</h3><div class="cat3"><p><b>Pembuka bocor</b>Simulasi memakai solenoid. Proposal memakai ball valve yang diputar servo.</p><p><b>Perataan debit</b>Simulasi belum memakai perataan 5 detik, jadi bocor 10% lebih sering lolos di sini.</p><p><b>Debit uji</b>Simulasi mulai dari 2,6 L/menit. Proposal memakai 3 L/menit dan satu debit yang lebih besar.</p></div></div></section>
@@ -671,6 +680,12 @@ C?.use('dictation').then(d=>{if(!d)return;dik=d;if($('mic'))$('mic').hidden=fals
 const ISI=['rvT','rvH','rvD','tnT','tnD','ssG','ssT','ssD','bkT','bkG'];
 C?.hot?.snapshot?.(()=>({f:ISI.map(i=>$(i).value),l:L?.j=='soal'?{q:L.q.map(x=>x.id),i:L.i,d:L.d,b:L.b}:null}));
 const pulih=d=>{d?.f?.forEach((v,i)=>{if(v)$(ISI[i]).value=v});if(d?.l){buka(d.l.q.map(i=>SOAL.find(x=>x.id==i)).filter(Boolean),d.l.i);L.d=d.l.d;L.b=d.l.b;soal()}};C?.hot?.ready?C.hot.ready(pulih):pulih(C?.hot?.data);
+/* ---------- video ---------- */
+{const v=$('vd'),B=[[0,'Pertanyaan yang bikin panik'],[14.1,'Bayangkan lorong dengan dua pintu'],[30.2,'Orangnya diganti air'],[40.9,'Kenapa harus menghafal kondisi normal'],[53.7,'Begitu bocor, selisihnya melompat'],[58.1,'Pastikan dulu, baru pompa mati'],[68.2,'Gunanya servo dan timbangan'],[84,'Tiga kata yang perlu diingat'],[89.2,'Tetes maju sempro']];
+$('vdB').innerHTML=B.map(([t,n],i)=>`<button data-i="${i}"><span>${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')}</span>${n}</button>`).join('');
+$('vdB').onclick=x=>{const b=x.target.closest('button');if(!b)return;const t=B[b.dataset.i][0]+.05,ke=()=>{v.currentTime=t};if(v.readyState)ke();else v.addEventListener('loadedmetadata',ke,{once:true});v.play().catch(()=>{})};
+v.ontimeupdate=()=>{const k=B.findLastIndex(b=>b[0]<=v.currentTime);[...$('vdB').children].forEach((b,i)=>b.setAttribute('aria-current',i==k))};
+new IntersectionObserver(e=>{if(!e.at(-1).isIntersecting)v.pause()}).observe(v)}
 /* ---------- tampilan akun ---------- */
 {const lalu=t=>{const s=Math.round((Date.now()-t)/1e3);return s<60?'baru saja':s<3600?Math.round(s/60)+' menit lalu':Math.round(s/3600)+' jam lalu'};let dulu=null,mt=0;
 const psn=(i,t,k)=>{$(i).textContent=t;$(i).className='pls '+(k||'')};
